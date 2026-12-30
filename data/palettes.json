@@ -1,0 +1,3989 @@
+{
+  "version": "1.0.0",
+  "totalColors": 433,
+  "counts": {
+    "dmc": 213,
+    "anchor": 46,
+    "cosmo": 30,
+    "perler": 72,
+    "hama": 36,
+    "artkal": 36
+  },
+  "symbols": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "+",
+    "=",
+    "#",
+    "@",
+    "%",
+    "&",
+    "*",
+    "?",
+    "~",
+    "^",
+    "$",
+    "!",
+    "/",
+    "a",
+    "b",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "k",
+    "m",
+    "n",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "x"
+  ],
+  "palettes": {
+    "dmc": [
+      {
+        "code": "B5200",
+        "name": "Snow White",
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "hex": "#FFFFFF",
+        "starter": true
+      },
+      {
+        "code": "BLANC",
+        "name": "White",
+        "r": 252,
+        "g": 251,
+        "b": 248,
+        "hex": "#FCFBF8",
+        "starter": true
+      },
+      {
+        "code": "3865",
+        "name": "Winter White",
+        "r": 249,
+        "g": 247,
+        "b": 241,
+        "hex": "#F9F7F1",
+        "starter": true
+      },
+      {
+        "code": "ECRU",
+        "name": "Ecru",
+        "r": 240,
+        "g": 234,
+        "b": 218,
+        "hex": "#F0EADA",
+        "starter": true
+      },
+      {
+        "code": "310",
+        "name": "Black",
+        "r": 20,
+        "g": 20,
+        "b": 20,
+        "hex": "#141414",
+        "starter": true
+      },
+      {
+        "code": "3799",
+        "name": "Pewter Gray V Dk",
+        "r": 66,
+        "g": 66,
+        "b": 66,
+        "hex": "#424242",
+        "starter": true
+      },
+      {
+        "code": "413",
+        "name": "Pewter Gray Dk",
+        "r": 86,
+        "g": 86,
+        "b": 86,
+        "hex": "#565656",
+        "starter": true
+      },
+      {
+        "code": "317",
+        "name": "Pewter Gray",
+        "r": 108,
+        "g": 108,
+        "b": 108,
+        "hex": "#6C6C6C",
+        "starter": true
+      },
+      {
+        "code": "414",
+        "name": "Steel Gray Dk",
+        "r": 140,
+        "g": 140,
+        "b": 140,
+        "hex": "#8C8C8C",
+        "starter": true
+      },
+      {
+        "code": "318",
+        "name": "Steel Gray Lt",
+        "r": 171,
+        "g": 171,
+        "b": 171,
+        "hex": "#ABABAB",
+        "starter": true
+      },
+      {
+        "code": "415",
+        "name": "Pearl Gray",
+        "r": 211,
+        "g": 211,
+        "b": 214,
+        "hex": "#D3D3D6",
+        "starter": true
+      },
+      {
+        "code": "762",
+        "name": "Pearl Gray V Lt",
+        "r": 236,
+        "g": 236,
+        "b": 236,
+        "hex": "#ECECEC",
+        "starter": true
+      },
+      {
+        "code": "666",
+        "name": "Bright Red",
+        "r": 227,
+        "g": 29,
+        "b": 66,
+        "hex": "#E31D42",
+        "starter": true
+      },
+      {
+        "code": "321",
+        "name": "Red",
+        "r": 199,
+        "g": 43,
+        "b": 59,
+        "hex": "#C72B3B",
+        "starter": true
+      },
+      {
+        "code": "304",
+        "name": "Red Med",
+        "r": 183,
+        "g": 31,
+        "b": 51,
+        "hex": "#B71F33",
+        "starter": true
+      },
+      {
+        "code": "498",
+        "name": "Red Dk",
+        "r": 167,
+        "g": 19,
+        "b": 43,
+        "hex": "#A7132B",
+        "starter": true
+      },
+      {
+        "code": "816",
+        "name": "Garnet",
+        "r": 151,
+        "g": 11,
+        "b": 35,
+        "hex": "#970B23",
+        "starter": true
+      },
+      {
+        "code": "815",
+        "name": "Garnet Med",
+        "r": 135,
+        "g": 7,
+        "b": 31,
+        "hex": "#87071F",
+        "starter": true
+      },
+      {
+        "code": "814",
+        "name": "Garnet Dk",
+        "r": 123,
+        "g": 0,
+        "b": 27,
+        "hex": "#7B001B",
+        "starter": true
+      },
+      {
+        "code": "902",
+        "name": "Garnet V Dk",
+        "r": 130,
+        "g": 38,
+        "b": 55,
+        "hex": "#822637",
+        "starter": false
+      },
+      {
+        "code": "350",
+        "name": "Coral Med",
+        "r": 224,
+        "g": 72,
+        "b": 72,
+        "hex": "#E04848",
+        "starter": true
+      },
+      {
+        "code": "351",
+        "name": "Coral",
+        "r": 233,
+        "g": 106,
+        "b": 103,
+        "hex": "#E96A67",
+        "starter": true
+      },
+      {
+        "code": "352",
+        "name": "Coral Lt",
+        "r": 253,
+        "g": 156,
+        "b": 151,
+        "hex": "#FD9C97",
+        "starter": false
+      },
+      {
+        "code": "353",
+        "name": "Peach",
+        "r": 254,
+        "g": 215,
+        "b": 204,
+        "hex": "#FED7CC",
+        "starter": false
+      },
+      {
+        "code": "349",
+        "name": "Coral Dk",
+        "r": 210,
+        "g": 16,
+        "b": 53,
+        "hex": "#D21035",
+        "starter": false
+      },
+      {
+        "code": "347",
+        "name": "Salmon V Dk",
+        "r": 191,
+        "g": 45,
+        "b": 45,
+        "hex": "#BF2D2D",
+        "starter": false
+      },
+      {
+        "code": "3328",
+        "name": "Salmon Dk",
+        "r": 227,
+        "g": 109,
+        "b": 109,
+        "hex": "#E36D6D",
+        "starter": false
+      },
+      {
+        "code": "760",
+        "name": "Salmon",
+        "r": 245,
+        "g": 173,
+        "b": 173,
+        "hex": "#F5ADAD",
+        "starter": false
+      },
+      {
+        "code": "761",
+        "name": "Salmon Lt",
+        "r": 255,
+        "g": 201,
+        "b": 201,
+        "hex": "#FFC9C9",
+        "starter": false
+      },
+      {
+        "code": "3712",
+        "name": "Salmon Med",
+        "r": 241,
+        "g": 135,
+        "b": 135,
+        "hex": "#F18787",
+        "starter": false
+      },
+      {
+        "code": "600",
+        "name": "Cranberry V Dk",
+        "r": 205,
+        "g": 47,
+        "b": 99,
+        "hex": "#CD2F63",
+        "starter": true
+      },
+      {
+        "code": "601",
+        "name": "Cranberry Dk",
+        "r": 209,
+        "g": 40,
+        "b": 106,
+        "hex": "#D1286A",
+        "starter": false
+      },
+      {
+        "code": "602",
+        "name": "Cranberry Med",
+        "r": 226,
+        "g": 72,
+        "b": 116,
+        "hex": "#E24874",
+        "starter": true
+      },
+      {
+        "code": "603",
+        "name": "Cranberry",
+        "r": 255,
+        "g": 164,
+        "b": 190,
+        "hex": "#FFA4BE",
+        "starter": true
+      },
+      {
+        "code": "604",
+        "name": "Cranberry Lt",
+        "r": 255,
+        "g": 176,
+        "b": 190,
+        "hex": "#FFB0BE",
+        "starter": false
+      },
+      {
+        "code": "605",
+        "name": "Cranberry V Lt",
+        "r": 255,
+        "g": 192,
+        "b": 205,
+        "hex": "#FFC0CD",
+        "starter": false
+      },
+      {
+        "code": "3607",
+        "name": "Plum Lt",
+        "r": 197,
+        "g": 73,
+        "b": 137,
+        "hex": "#C54989",
+        "starter": false
+      },
+      {
+        "code": "3608",
+        "name": "Plum V Lt",
+        "r": 234,
+        "g": 156,
+        "b": 196,
+        "hex": "#EA9CC4",
+        "starter": false
+      },
+      {
+        "code": "3609",
+        "name": "Plum Ult Lt",
+        "r": 244,
+        "g": 174,
+        "b": 213,
+        "hex": "#F4AED5",
+        "starter": false
+      },
+      {
+        "code": "818",
+        "name": "Baby Pink",
+        "r": 255,
+        "g": 223,
+        "b": 217,
+        "hex": "#FFDFD9",
+        "starter": true
+      },
+      {
+        "code": "819",
+        "name": "Baby Pink Lt",
+        "r": 255,
+        "g": 238,
+        "b": 235,
+        "hex": "#FFEEEB",
+        "starter": false
+      },
+      {
+        "code": "3716",
+        "name": "Dusty Rose V Lt",
+        "r": 255,
+        "g": 189,
+        "b": 189,
+        "hex": "#FFBDBD",
+        "starter": true
+      },
+      {
+        "code": "3354",
+        "name": "Dusty Rose Lt",
+        "r": 228,
+        "g": 166,
+        "b": 172,
+        "hex": "#E4A6AC",
+        "starter": false
+      },
+      {
+        "code": "3733",
+        "name": "Dusty Rose",
+        "r": 232,
+        "g": 135,
+        "b": 155,
+        "hex": "#E8879B",
+        "starter": false
+      },
+      {
+        "code": "3731",
+        "name": "Dusty Rose V Dk",
+        "r": 218,
+        "g": 103,
+        "b": 131,
+        "hex": "#DA6783",
+        "starter": false
+      },
+      {
+        "code": "335",
+        "name": "Rose",
+        "r": 238,
+        "g": 84,
+        "b": 110,
+        "hex": "#EE546E",
+        "starter": true
+      },
+      {
+        "code": "309",
+        "name": "Rose Dk",
+        "r": 186,
+        "g": 74,
+        "b": 74,
+        "hex": "#BA4A4A",
+        "starter": false
+      },
+      {
+        "code": "326",
+        "name": "Rose V Dk",
+        "r": 179,
+        "g": 59,
+        "b": 75,
+        "hex": "#B33B4B",
+        "starter": false
+      },
+      {
+        "code": "963",
+        "name": "Dusty Rose Ult V Lt",
+        "r": 255,
+        "g": 215,
+        "b": 215,
+        "hex": "#FFD7D7",
+        "starter": false
+      },
+      {
+        "code": "3801",
+        "name": "Melon V Dk",
+        "r": 231,
+        "g": 73,
+        "b": 103,
+        "hex": "#E74967",
+        "starter": false
+      },
+      {
+        "code": "947",
+        "name": "Burnt Orange",
+        "r": 255,
+        "g": 123,
+        "b": 77,
+        "hex": "#FF7B4D",
+        "starter": true
+      },
+      {
+        "code": "946",
+        "name": "Burnt Orange Med",
+        "r": 235,
+        "g": 99,
+        "b": 7,
+        "hex": "#EB6307",
+        "starter": true
+      },
+      {
+        "code": "900",
+        "name": "Burnt Orange Dk",
+        "r": 209,
+        "g": 88,
+        "b": 7,
+        "hex": "#D15807",
+        "starter": true
+      },
+      {
+        "code": "920",
+        "name": "Copper Med",
+        "r": 172,
+        "g": 84,
+        "b": 20,
+        "hex": "#AC5414",
+        "starter": true
+      },
+      {
+        "code": "921",
+        "name": "Copper",
+        "r": 198,
+        "g": 98,
+        "b": 24,
+        "hex": "#C66218",
+        "starter": false
+      },
+      {
+        "code": "922",
+        "name": "Copper Lt",
+        "r": 226,
+        "g": 115,
+        "b": 35,
+        "hex": "#E27323",
+        "starter": false
+      },
+      {
+        "code": "919",
+        "name": "Red Copper",
+        "r": 166,
+        "g": 69,
+        "b": 16,
+        "hex": "#A64510",
+        "starter": false
+      },
+      {
+        "code": "918",
+        "name": "Red Copper Dk",
+        "r": 130,
+        "g": 52,
+        "b": 10,
+        "hex": "#82340A",
+        "starter": false
+      },
+      {
+        "code": "740",
+        "name": "Tangerine",
+        "r": 255,
+        "g": 139,
+        "b": 0,
+        "hex": "#FF8B00",
+        "starter": true
+      },
+      {
+        "code": "741",
+        "name": "Tangerine Med",
+        "r": 255,
+        "g": 163,
+        "b": 43,
+        "hex": "#FFA32B",
+        "starter": true
+      },
+      {
+        "code": "742",
+        "name": "Tangerine Lt",
+        "r": 255,
+        "g": 191,
+        "b": 87,
+        "hex": "#FFBF57",
+        "starter": true
+      },
+      {
+        "code": "743",
+        "name": "Yellow Med",
+        "r": 254,
+        "g": 211,
+        "b": 118,
+        "hex": "#FED376",
+        "starter": true
+      },
+      {
+        "code": "744",
+        "name": "Yellow Pale",
+        "r": 255,
+        "g": 231,
+        "b": 147,
+        "hex": "#FFE793",
+        "starter": true
+      },
+      {
+        "code": "745",
+        "name": "Yellow Lt Pale",
+        "r": 255,
+        "g": 233,
+        "b": 173,
+        "hex": "#FFE9AD",
+        "starter": false
+      },
+      {
+        "code": "720",
+        "name": "Orange Spice Dk",
+        "r": 229,
+        "g": 92,
+        "b": 31,
+        "hex": "#E55C1F",
+        "starter": false
+      },
+      {
+        "code": "721",
+        "name": "Orange Spice Med",
+        "r": 242,
+        "g": 120,
+        "b": 66,
+        "hex": "#F27842",
+        "starter": false
+      },
+      {
+        "code": "722",
+        "name": "Orange Spice Lt",
+        "r": 247,
+        "g": 151,
+        "b": 111,
+        "hex": "#F7976F",
+        "starter": false
+      },
+      {
+        "code": "3824",
+        "name": "Apricot Lt",
+        "r": 254,
+        "g": 205,
+        "b": 172,
+        "hex": "#FECDAC",
+        "starter": false
+      },
+      {
+        "code": "3825",
+        "name": "Pumpkin Pale",
+        "r": 253,
+        "g": 189,
+        "b": 150,
+        "hex": "#FDBD96",
+        "starter": false
+      },
+      {
+        "code": "3853",
+        "name": "Autumn Gold Dk",
+        "r": 242,
+        "g": 175,
+        "b": 104,
+        "hex": "#F2AF68",
+        "starter": false
+      },
+      {
+        "code": "3854",
+        "name": "Autumn Gold Med",
+        "r": 242,
+        "g": 175,
+        "b": 104,
+        "hex": "#F2AF68",
+        "starter": false
+      },
+      {
+        "code": "3855",
+        "name": "Autumn Gold Lt",
+        "r": 250,
+        "g": 211,
+        "b": 150,
+        "hex": "#FAD396",
+        "starter": false
+      },
+      {
+        "code": "972",
+        "name": "Canary Deep",
+        "r": 255,
+        "g": 181,
+        "b": 21,
+        "hex": "#FFB515",
+        "starter": true
+      },
+      {
+        "code": "973",
+        "name": "Canary Bright",
+        "r": 255,
+        "g": 227,
+        "b": 0,
+        "hex": "#FFE300",
+        "starter": true
+      },
+      {
+        "code": "444",
+        "name": "Lemon Dk",
+        "r": 255,
+        "g": 214,
+        "b": 0,
+        "hex": "#FFD600",
+        "starter": true
+      },
+      {
+        "code": "307",
+        "name": "Lemon",
+        "r": 253,
+        "g": 237,
+        "b": 84,
+        "hex": "#FDED54",
+        "starter": true
+      },
+      {
+        "code": "445",
+        "name": "Lemon Lt",
+        "r": 255,
+        "g": 251,
+        "b": 139,
+        "hex": "#FFFB8B",
+        "starter": false
+      },
+      {
+        "code": "725",
+        "name": "Topaz Med Lt",
+        "r": 255,
+        "g": 200,
+        "b": 64,
+        "hex": "#FFC840",
+        "starter": false
+      },
+      {
+        "code": "726",
+        "name": "Topaz Lt",
+        "r": 253,
+        "g": 215,
+        "b": 85,
+        "hex": "#FDD755",
+        "starter": false
+      },
+      {
+        "code": "727",
+        "name": "Topaz V Lt",
+        "r": 255,
+        "g": 241,
+        "b": 175,
+        "hex": "#FFF1AF",
+        "starter": false
+      },
+      {
+        "code": "783",
+        "name": "Topaz Med",
+        "r": 206,
+        "g": 145,
+        "b": 36,
+        "hex": "#CE9124",
+        "starter": true
+      },
+      {
+        "code": "782",
+        "name": "Topaz Dk",
+        "r": 174,
+        "g": 119,
+        "b": 32,
+        "hex": "#AE7720",
+        "starter": false
+      },
+      {
+        "code": "780",
+        "name": "Topaz Ult V Dk",
+        "r": 148,
+        "g": 99,
+        "b": 26,
+        "hex": "#94631A",
+        "starter": false
+      },
+      {
+        "code": "3820",
+        "name": "Straw Dk",
+        "r": 223,
+        "g": 182,
+        "b": 95,
+        "hex": "#DFB65F",
+        "starter": false
+      },
+      {
+        "code": "3821",
+        "name": "Straw",
+        "r": 243,
+        "g": 206,
+        "b": 117,
+        "hex": "#F3CE75",
+        "starter": false
+      },
+      {
+        "code": "3822",
+        "name": "Straw Lt",
+        "r": 246,
+        "g": 220,
+        "b": 152,
+        "hex": "#F6DC98",
+        "starter": false
+      },
+      {
+        "code": "3823",
+        "name": "Yellow Ult Pale",
+        "r": 255,
+        "g": 253,
+        "b": 227,
+        "hex": "#FFFDE3",
+        "starter": false
+      },
+      {
+        "code": "890",
+        "name": "Pistachio Grn Ult Dk",
+        "r": 23,
+        "g": 73,
+        "b": 35,
+        "hex": "#174923",
+        "starter": true
+      },
+      {
+        "code": "319",
+        "name": "Pistachio Grn V Dk",
+        "r": 32,
+        "g": 95,
+        "b": 46,
+        "hex": "#205F2E",
+        "starter": true
+      },
+      {
+        "code": "367",
+        "name": "Pistachio Grn Dk",
+        "r": 97,
+        "g": 122,
+        "b": 82,
+        "hex": "#617A52",
+        "starter": true
+      },
+      {
+        "code": "320",
+        "name": "Pistachio Grn Med",
+        "r": 105,
+        "g": 136,
+        "b": 90,
+        "hex": "#69885A",
+        "starter": true
+      },
+      {
+        "code": "368",
+        "name": "Pistachio Grn Lt",
+        "r": 166,
+        "g": 194,
+        "b": 152,
+        "hex": "#A6C298",
+        "starter": true
+      },
+      {
+        "code": "369",
+        "name": "Pistachio Grn V Lt",
+        "r": 215,
+        "g": 237,
+        "b": 204,
+        "hex": "#D7EDCC",
+        "starter": false
+      },
+      {
+        "code": "699",
+        "name": "Green",
+        "r": 5,
+        "g": 101,
+        "b": 23,
+        "hex": "#056517",
+        "starter": true
+      },
+      {
+        "code": "700",
+        "name": "Green Bright",
+        "r": 7,
+        "g": 115,
+        "b": 27,
+        "hex": "#07731B",
+        "starter": true
+      },
+      {
+        "code": "701",
+        "name": "Green Lt",
+        "r": 63,
+        "g": 143,
+        "b": 41,
+        "hex": "#3F8F29",
+        "starter": true
+      },
+      {
+        "code": "702",
+        "name": "Kelly Green",
+        "r": 71,
+        "g": 167,
+        "b": 47,
+        "hex": "#47A72F",
+        "starter": true
+      },
+      {
+        "code": "703",
+        "name": "Chartreuse",
+        "r": 123,
+        "g": 181,
+        "b": 71,
+        "hex": "#7BB547",
+        "starter": true
+      },
+      {
+        "code": "704",
+        "name": "Chartreuse Bright",
+        "r": 158,
+        "g": 207,
+        "b": 52,
+        "hex": "#9ECF34",
+        "starter": true
+      },
+      {
+        "code": "907",
+        "name": "Parrot Green Lt",
+        "r": 199,
+        "g": 230,
+        "b": 102,
+        "hex": "#C7E666",
+        "starter": false
+      },
+      {
+        "code": "906",
+        "name": "Parrot Green Med",
+        "r": 127,
+        "g": 179,
+        "b": 53,
+        "hex": "#7FB335",
+        "starter": false
+      },
+      {
+        "code": "905",
+        "name": "Parrot Green Dk",
+        "r": 98,
+        "g": 138,
+        "b": 40,
+        "hex": "#628A28",
+        "starter": false
+      },
+      {
+        "code": "904",
+        "name": "Parrot Green V Dk",
+        "r": 85,
+        "g": 120,
+        "b": 34,
+        "hex": "#557822",
+        "starter": false
+      },
+      {
+        "code": "986",
+        "name": "Forest Green V Dk",
+        "r": 64,
+        "g": 82,
+        "b": 48,
+        "hex": "#405230",
+        "starter": false
+      },
+      {
+        "code": "987",
+        "name": "Forest Green Dk",
+        "r": 88,
+        "g": 113,
+        "b": 65,
+        "hex": "#587141",
+        "starter": false
+      },
+      {
+        "code": "988",
+        "name": "Forest Green Med",
+        "r": 115,
+        "g": 139,
+        "b": 91,
+        "hex": "#738B5B",
+        "starter": false
+      },
+      {
+        "code": "989",
+        "name": "Forest Green",
+        "r": 141,
+        "g": 166,
+        "b": 117,
+        "hex": "#8DA675",
+        "starter": false
+      },
+      {
+        "code": "472",
+        "name": "Avocado Grn Ult Lt",
+        "r": 216,
+        "g": 228,
+        "b": 152,
+        "hex": "#D8E498",
+        "starter": false
+      },
+      {
+        "code": "471",
+        "name": "Avocado Grn V Lt",
+        "r": 174,
+        "g": 191,
+        "b": 121,
+        "hex": "#AEBF79",
+        "starter": false
+      },
+      {
+        "code": "470",
+        "name": "Avocado Grn Lt",
+        "r": 148,
+        "g": 171,
+        "b": 79,
+        "hex": "#94AB4F",
+        "starter": false
+      },
+      {
+        "code": "469",
+        "name": "Avocado Grn",
+        "r": 114,
+        "g": 132,
+        "b": 60,
+        "hex": "#72843C",
+        "starter": false
+      },
+      {
+        "code": "937",
+        "name": "Avocado Grn Med",
+        "r": 98,
+        "g": 113,
+        "b": 51,
+        "hex": "#627133",
+        "starter": false
+      },
+      {
+        "code": "936",
+        "name": "Avocado Grn V Dk",
+        "r": 76,
+        "g": 88,
+        "b": 38,
+        "hex": "#4C5826",
+        "starter": false
+      },
+      {
+        "code": "3345",
+        "name": "Hunter Green Dk",
+        "r": 27,
+        "g": 89,
+        "b": 21,
+        "hex": "#1B5915",
+        "starter": false
+      },
+      {
+        "code": "3346",
+        "name": "Hunter Green",
+        "r": 64,
+        "g": 106,
+        "b": 58,
+        "hex": "#406A3A",
+        "starter": false
+      },
+      {
+        "code": "3347",
+        "name": "Yellow Green Med",
+        "r": 113,
+        "g": 158,
+        "b": 92,
+        "hex": "#719E5C",
+        "starter": false
+      },
+      {
+        "code": "3348",
+        "name": "Yellow Green Lt",
+        "r": 204,
+        "g": 217,
+        "b": 147,
+        "hex": "#CCD993",
+        "starter": false
+      },
+      {
+        "code": "3808",
+        "name": "Turquoise Ult V Dk",
+        "r": 54,
+        "g": 105,
+        "b": 112,
+        "hex": "#366970",
+        "starter": true
+      },
+      {
+        "code": "3809",
+        "name": "Turquoise V Dk",
+        "r": 63,
+        "g": 124,
+        "b": 133,
+        "hex": "#3F7C85",
+        "starter": true
+      },
+      {
+        "code": "3810",
+        "name": "Turquoise Dk",
+        "r": 72,
+        "g": 142,
+        "b": 154,
+        "hex": "#488E9A",
+        "starter": true
+      },
+      {
+        "code": "3811",
+        "name": "Turquoise V Lt",
+        "r": 188,
+        "g": 227,
+        "b": 230,
+        "hex": "#BCE3E6",
+        "starter": true
+      },
+      {
+        "code": "3847",
+        "name": "Teal Green Dk",
+        "r": 52,
+        "g": 125,
+        "b": 117,
+        "hex": "#347D75",
+        "starter": true
+      },
+      {
+        "code": "3848",
+        "name": "Teal Green Med",
+        "r": 85,
+        "g": 147,
+        "b": 146,
+        "hex": "#559392",
+        "starter": true
+      },
+      {
+        "code": "3849",
+        "name": "Teal Green Lt",
+        "r": 82,
+        "g": 179,
+        "b": 164,
+        "hex": "#52B3A4",
+        "starter": true
+      },
+      {
+        "code": "991",
+        "name": "Aquamarine Dk",
+        "r": 71,
+        "g": 123,
+        "b": 110,
+        "hex": "#477B6E",
+        "starter": true
+      },
+      {
+        "code": "992",
+        "name": "Aquamarine Lt",
+        "r": 111,
+        "g": 174,
+        "b": 159,
+        "hex": "#6FAE9F",
+        "starter": false
+      },
+      {
+        "code": "993",
+        "name": "Aquamarine V Lt",
+        "r": 144,
+        "g": 192,
+        "b": 180,
+        "hex": "#90C0B4",
+        "starter": false
+      },
+      {
+        "code": "959",
+        "name": "Sea Green Med",
+        "r": 89,
+        "g": 199,
+        "b": 180,
+        "hex": "#59C7B4",
+        "starter": false
+      },
+      {
+        "code": "958",
+        "name": "Sea Green Dk",
+        "r": 62,
+        "g": 182,
+        "b": 161,
+        "hex": "#3EB6A1",
+        "starter": false
+      },
+      {
+        "code": "964",
+        "name": "Sea Green Lt",
+        "r": 169,
+        "g": 226,
+        "b": 216,
+        "hex": "#A9E2D8",
+        "starter": false
+      },
+      {
+        "code": "3846",
+        "name": "Bright Turquoise Lt",
+        "r": 6,
+        "g": 227,
+        "b": 230,
+        "hex": "#06E3E6",
+        "starter": false
+      },
+      {
+        "code": "3845",
+        "name": "Bright Turquoise Med",
+        "r": 4,
+        "g": 196,
+        "b": 202,
+        "hex": "#04C4CA",
+        "starter": false
+      },
+      {
+        "code": "3844",
+        "name": "Bright Turquoise Dk",
+        "r": 18,
+        "g": 174,
+        "b": 186,
+        "hex": "#12AEBA",
+        "starter": false
+      },
+      {
+        "code": "3843",
+        "name": "Electric Blue",
+        "r": 20,
+        "g": 170,
+        "b": 208,
+        "hex": "#14AAD0",
+        "starter": false
+      },
+      {
+        "code": "823",
+        "name": "Navy Blue Dk",
+        "r": 33,
+        "g": 48,
+        "b": 99,
+        "hex": "#213063",
+        "starter": true
+      },
+      {
+        "code": "939",
+        "name": "Navy Blue V Dk",
+        "r": 27,
+        "g": 40,
+        "b": 83,
+        "hex": "#1B2853",
+        "starter": true
+      },
+      {
+        "code": "336",
+        "name": "Navy Blue",
+        "r": 37,
+        "g": 59,
+        "b": 115,
+        "hex": "#253B73",
+        "starter": true
+      },
+      {
+        "code": "820",
+        "name": "Royal Blue V Dk",
+        "r": 14,
+        "g": 54,
+        "b": 92,
+        "hex": "#0E365C",
+        "starter": true
+      },
+      {
+        "code": "796",
+        "name": "Royal Blue Dk",
+        "r": 17,
+        "g": 65,
+        "b": 109,
+        "hex": "#11416D",
+        "starter": true
+      },
+      {
+        "code": "797",
+        "name": "Royal Blue",
+        "r": 19,
+        "g": 71,
+        "b": 125,
+        "hex": "#13477D",
+        "starter": true
+      },
+      {
+        "code": "798",
+        "name": "Delft Blue Dk",
+        "r": 70,
+        "g": 106,
+        "b": 142,
+        "hex": "#466A8E",
+        "starter": true
+      },
+      {
+        "code": "799",
+        "name": "Delft Blue Med",
+        "r": 116,
+        "g": 142,
+        "b": 182,
+        "hex": "#748EB6",
+        "starter": true
+      },
+      {
+        "code": "800",
+        "name": "Delft Blue Pale",
+        "r": 192,
+        "g": 204,
+        "b": 222,
+        "hex": "#C0CCDE",
+        "starter": true
+      },
+      {
+        "code": "809",
+        "name": "Delft Blue",
+        "r": 148,
+        "g": 168,
+        "b": 198,
+        "hex": "#94A8C6",
+        "starter": false
+      },
+      {
+        "code": "3755",
+        "name": "Baby Blue",
+        "r": 147,
+        "g": 180,
+        "b": 206,
+        "hex": "#93B4CE",
+        "starter": true
+      },
+      {
+        "code": "3325",
+        "name": "Baby Blue Lt",
+        "r": 184,
+        "g": 210,
+        "b": 230,
+        "hex": "#B8D2E6",
+        "starter": true
+      },
+      {
+        "code": "3756",
+        "name": "Baby Blue Ult V Lt",
+        "r": 238,
+        "g": 252,
+        "b": 252,
+        "hex": "#EEFCFC",
+        "starter": false
+      },
+      {
+        "code": "995",
+        "name": "Electric Blue Dk",
+        "r": 38,
+        "g": 150,
+        "b": 182,
+        "hex": "#2696B6",
+        "starter": false
+      },
+      {
+        "code": "996",
+        "name": "Electric Blue Med",
+        "r": 48,
+        "g": 194,
+        "b": 236,
+        "hex": "#30C2EC",
+        "starter": false
+      },
+      {
+        "code": "3842",
+        "name": "Wedgwood V Dk",
+        "r": 50,
+        "g": 102,
+        "b": 124,
+        "hex": "#32667C",
+        "starter": false
+      },
+      {
+        "code": "517",
+        "name": "Wedgwood Dk",
+        "r": 59,
+        "g": 118,
+        "b": 143,
+        "hex": "#3B768F",
+        "starter": false
+      },
+      {
+        "code": "518",
+        "name": "Wedgwood Lt",
+        "r": 79,
+        "g": 147,
+        "b": 167,
+        "hex": "#4F93A7",
+        "starter": false
+      },
+      {
+        "code": "519",
+        "name": "Sky Blue",
+        "r": 126,
+        "g": 177,
+        "b": 200,
+        "hex": "#7EB1C8",
+        "starter": false
+      },
+      {
+        "code": "930",
+        "name": "Antique Blue Dk",
+        "r": 69,
+        "g": 92,
+        "b": 113,
+        "hex": "#455C71",
+        "starter": false
+      },
+      {
+        "code": "931",
+        "name": "Antique Blue Med",
+        "r": 106,
+        "g": 133,
+        "b": 158,
+        "hex": "#6A859E",
+        "starter": false
+      },
+      {
+        "code": "932",
+        "name": "Antique Blue Lt",
+        "r": 162,
+        "g": 181,
+        "b": 198,
+        "hex": "#A2B5C6",
+        "starter": false
+      },
+      {
+        "code": "3750",
+        "name": "Antique Blue V Dk",
+        "r": 56,
+        "g": 76,
+        "b": 94,
+        "hex": "#384C5E",
+        "starter": false
+      },
+      {
+        "code": "3752",
+        "name": "Antique Blue V Lt",
+        "r": 199,
+        "g": 209,
+        "b": 219,
+        "hex": "#C7D1DB",
+        "starter": false
+      },
+      {
+        "code": "550",
+        "name": "Violet V Dk",
+        "r": 92,
+        "g": 24,
+        "b": 78,
+        "hex": "#5C184E",
+        "starter": true
+      },
+      {
+        "code": "552",
+        "name": "Violet Med",
+        "r": 128,
+        "g": 58,
+        "b": 107,
+        "hex": "#803A6B",
+        "starter": true
+      },
+      {
+        "code": "553",
+        "name": "Violet",
+        "r": 163,
+        "g": 99,
+        "b": 139,
+        "hex": "#A3638B",
+        "starter": true
+      },
+      {
+        "code": "554",
+        "name": "Violet Lt",
+        "r": 219,
+        "g": 179,
+        "b": 203,
+        "hex": "#DBB3CB",
+        "starter": true
+      },
+      {
+        "code": "208",
+        "name": "Lavender V Dk",
+        "r": 131,
+        "g": 91,
+        "b": 139,
+        "hex": "#835B8B",
+        "starter": true
+      },
+      {
+        "code": "209",
+        "name": "Lavender Dk",
+        "r": 163,
+        "g": 123,
+        "b": 167,
+        "hex": "#A37BA7",
+        "starter": true
+      },
+      {
+        "code": "210",
+        "name": "Lavender Med",
+        "r": 195,
+        "g": 159,
+        "b": 195,
+        "hex": "#C39FC3",
+        "starter": true
+      },
+      {
+        "code": "211",
+        "name": "Lavender Lt",
+        "r": 227,
+        "g": 203,
+        "b": 227,
+        "hex": "#E3CBE3",
+        "starter": true
+      },
+      {
+        "code": "3837",
+        "name": "Lavender Ult Dk",
+        "r": 108,
+        "g": 58,
+        "b": 110,
+        "hex": "#6C3A6E",
+        "starter": false
+      },
+      {
+        "code": "327",
+        "name": "Violet Dk",
+        "r": 99,
+        "g": 54,
+        "b": 102,
+        "hex": "#633666",
+        "starter": false
+      },
+      {
+        "code": "333",
+        "name": "Blue Violet V Dk",
+        "r": 92,
+        "g": 84,
+        "b": 120,
+        "hex": "#5C5478",
+        "starter": false
+      },
+      {
+        "code": "340",
+        "name": "Blue Violet Med",
+        "r": 173,
+        "g": 167,
+        "b": 199,
+        "hex": "#ADA7C7",
+        "starter": false
+      },
+      {
+        "code": "341",
+        "name": "Blue Violet Lt",
+        "r": 183,
+        "g": 191,
+        "b": 221,
+        "hex": "#B7BFDD",
+        "starter": false
+      },
+      {
+        "code": "3746",
+        "name": "Blue Violet Dk",
+        "r": 119,
+        "g": 107,
+        "b": 152,
+        "hex": "#776B98",
+        "starter": false
+      },
+      {
+        "code": "3747",
+        "name": "Blue Violet V Lt",
+        "r": 211,
+        "g": 215,
+        "b": 237,
+        "hex": "#D3D7ED",
+        "starter": false
+      },
+      {
+        "code": "791",
+        "name": "Cornflower Blue V Dk",
+        "r": 70,
+        "g": 69,
+        "b": 99,
+        "hex": "#464563",
+        "starter": false
+      },
+      {
+        "code": "792",
+        "name": "Cornflower Blue Dk",
+        "r": 85,
+        "g": 91,
+        "b": 123,
+        "hex": "#555B7B",
+        "starter": false
+      },
+      {
+        "code": "793",
+        "name": "Cornflower Blue Med",
+        "r": 112,
+        "g": 125,
+        "b": 162,
+        "hex": "#707DA2",
+        "starter": false
+      },
+      {
+        "code": "794",
+        "name": "Cornflower Blue Lt",
+        "r": 143,
+        "g": 156,
+        "b": 193,
+        "hex": "#8F9CC1",
+        "starter": false
+      },
+      {
+        "code": "3371",
+        "name": "Black Brown",
+        "r": 30,
+        "g": 17,
+        "b": 8,
+        "hex": "#1E1108",
+        "starter": true
+      },
+      {
+        "code": "938",
+        "name": "Coffee Brown Ult Dk",
+        "r": 54,
+        "g": 31,
+        "b": 14,
+        "hex": "#361F0E",
+        "starter": true
+      },
+      {
+        "code": "898",
+        "name": "Coffee Brown V Dk",
+        "r": 73,
+        "g": 42,
+        "b": 19,
+        "hex": "#492A13",
+        "starter": true
+      },
+      {
+        "code": "801",
+        "name": "Coffee Brown Dk",
+        "r": 101,
+        "g": 57,
+        "b": 25,
+        "hex": "#653919",
+        "starter": true
+      },
+      {
+        "code": "433",
+        "name": "Brown Med",
+        "r": 122,
+        "g": 69,
+        "b": 31,
+        "hex": "#7A451F",
+        "starter": true
+      },
+      {
+        "code": "434",
+        "name": "Brown Lt",
+        "r": 152,
+        "g": 94,
+        "b": 51,
+        "hex": "#985E33",
+        "starter": true
+      },
+      {
+        "code": "435",
+        "name": "Brown V Lt",
+        "r": 184,
+        "g": 119,
+        "b": 72,
+        "hex": "#B87748",
+        "starter": true
+      },
+      {
+        "code": "436",
+        "name": "Tan",
+        "r": 203,
+        "g": 144,
+        "b": 81,
+        "hex": "#CB9051",
+        "starter": true
+      },
+      {
+        "code": "437",
+        "name": "Tan Lt",
+        "r": 228,
+        "g": 187,
+        "b": 142,
+        "hex": "#E4BB8E",
+        "starter": true
+      },
+      {
+        "code": "738",
+        "name": "Tan V Lt",
+        "r": 236,
+        "g": 204,
+        "b": 158,
+        "hex": "#ECCC9E",
+        "starter": true
+      },
+      {
+        "code": "739",
+        "name": "Tan Ult V Lt",
+        "r": 248,
+        "g": 228,
+        "b": 200,
+        "hex": "#F8E4C8",
+        "starter": true
+      },
+      {
+        "code": "300",
+        "name": "Mahogany V Dk",
+        "r": 111,
+        "g": 47,
+        "b": 0,
+        "hex": "#6F2F00",
+        "starter": false
+      },
+      {
+        "code": "301",
+        "name": "Mahogany Med",
+        "r": 179,
+        "g": 95,
+        "b": 43,
+        "hex": "#B35F2B",
+        "starter": false
+      },
+      {
+        "code": "400",
+        "name": "Mahogany Dk",
+        "r": 143,
+        "g": 67,
+        "b": 15,
+        "hex": "#8F430F",
+        "starter": false
+      },
+      {
+        "code": "402",
+        "name": "Mahogany V Lt",
+        "r": 247,
+        "g": 167,
+        "b": 119,
+        "hex": "#F7A777",
+        "starter": false
+      },
+      {
+        "code": "3776",
+        "name": "Mahogany Lt",
+        "r": 207,
+        "g": 121,
+        "b": 57,
+        "hex": "#CF7939",
+        "starter": false
+      },
+      {
+        "code": "3770",
+        "name": "Tawny V Lt",
+        "r": 255,
+        "g": 238,
+        "b": 227,
+        "hex": "#FFEEE3",
+        "starter": true
+      },
+      {
+        "code": "945",
+        "name": "Tawny",
+        "r": 251,
+        "g": 213,
+        "b": 187,
+        "hex": "#FBD5BB",
+        "starter": true
+      },
+      {
+        "code": "3856",
+        "name": "Mahogany Ult V Lt",
+        "r": 255,
+        "g": 211,
+        "b": 181,
+        "hex": "#FFD3B5",
+        "starter": false
+      },
+      {
+        "code": "951",
+        "name": "Tawny Lt",
+        "r": 255,
+        "g": 226,
+        "b": 207,
+        "hex": "#FFE2CF",
+        "starter": false
+      },
+      {
+        "code": "3774",
+        "name": "Desert Sand V Lt",
+        "r": 243,
+        "g": 225,
+        "b": 215,
+        "hex": "#F3E1D7",
+        "starter": false
+      },
+      {
+        "code": "950",
+        "name": "Desert Sand Lt",
+        "r": 238,
+        "g": 211,
+        "b": 196,
+        "hex": "#EED3C4",
+        "starter": false
+      },
+      {
+        "code": "3064",
+        "name": "Desert Sand",
+        "r": 196,
+        "g": 142,
+        "b": 112,
+        "hex": "#C48E70",
+        "starter": false
+      },
+      {
+        "code": "407",
+        "name": "Desert Sand Dk",
+        "r": 187,
+        "g": 129,
+        "b": 97,
+        "hex": "#BB8161",
+        "starter": false
+      },
+      {
+        "code": "3772",
+        "name": "Desert Sand V Dk",
+        "r": 160,
+        "g": 108,
+        "b": 80,
+        "hex": "#A06C50",
+        "starter": false
+      },
+      {
+        "code": "632",
+        "name": "Desert Sand Ult V Dk",
+        "r": 135,
+        "g": 85,
+        "b": 57,
+        "hex": "#875539",
+        "starter": false
+      },
+      {
+        "code": "842",
+        "name": "Beige Brown V Lt",
+        "r": 209,
+        "g": 186,
+        "b": 161,
+        "hex": "#D1BAA1",
+        "starter": false
+      },
+      {
+        "code": "841",
+        "name": "Beige Brown Lt",
+        "r": 182,
+        "g": 155,
+        "b": 126,
+        "hex": "#B69B7E",
+        "starter": false
+      },
+      {
+        "code": "840",
+        "name": "Beige Brown Med",
+        "r": 154,
+        "g": 124,
+        "b": 92,
+        "hex": "#9A7C5C",
+        "starter": false
+      },
+      {
+        "code": "839",
+        "name": "Beige Brown Dk",
+        "r": 103,
+        "g": 85,
+        "b": 65,
+        "hex": "#675541",
+        "starter": false
+      },
+      {
+        "code": "838",
+        "name": "Beige Brown V Dk",
+        "r": 89,
+        "g": 73,
+        "b": 55,
+        "hex": "#594937",
+        "starter": false
+      },
+      {
+        "code": "645",
+        "name": "Beaver Gray V Dk",
+        "r": 110,
+        "g": 101,
+        "b": 92,
+        "hex": "#6E655C",
+        "starter": false
+      },
+      {
+        "code": "646",
+        "name": "Beaver Gray Dk",
+        "r": 135,
+        "g": 125,
+        "b": 115,
+        "hex": "#877D73",
+        "starter": false
+      },
+      {
+        "code": "647",
+        "name": "Beaver Gray Med",
+        "r": 176,
+        "g": 166,
+        "b": 156,
+        "hex": "#B0A69C",
+        "starter": false
+      },
+      {
+        "code": "648",
+        "name": "Beaver Gray Lt",
+        "r": 188,
+        "g": 180,
+        "b": 172,
+        "hex": "#BCB4AC",
+        "starter": false
+      },
+      {
+        "code": "3072",
+        "name": "Beaver Gray V Lt",
+        "r": 230,
+        "g": 232,
+        "b": 232,
+        "hex": "#E6E8E8",
+        "starter": false
+      }
+    ],
+    "anchor": [
+      {
+        "code": "1",
+        "name": "White",
+        "r": 254,
+        "g": 254,
+        "b": 254,
+        "hex": "#FEFEFE",
+        "starter": true
+      },
+      {
+        "code": "2",
+        "name": "Natural White",
+        "r": 249,
+        "g": 246,
+        "b": 238,
+        "hex": "#F9F6EE",
+        "starter": true
+      },
+      {
+        "code": "387",
+        "name": "Ecru",
+        "r": 240,
+        "g": 233,
+        "b": 214,
+        "hex": "#F0E9D6",
+        "starter": true
+      },
+      {
+        "code": "403",
+        "name": "Black",
+        "r": 20,
+        "g": 20,
+        "b": 20,
+        "hex": "#141414",
+        "starter": true
+      },
+      {
+        "code": "401",
+        "name": "Dark Pewter",
+        "r": 68,
+        "g": 68,
+        "b": 70,
+        "hex": "#444446",
+        "starter": true
+      },
+      {
+        "code": "400",
+        "name": "Charcoal",
+        "r": 102,
+        "g": 102,
+        "b": 105,
+        "hex": "#666669",
+        "starter": true
+      },
+      {
+        "code": "399",
+        "name": "Mid Gray",
+        "r": 142,
+        "g": 142,
+        "b": 146,
+        "hex": "#8E8E92",
+        "starter": true
+      },
+      {
+        "code": "398",
+        "name": "Light Gray",
+        "r": 182,
+        "g": 182,
+        "b": 186,
+        "hex": "#B6B6BA",
+        "starter": true
+      },
+      {
+        "code": "397",
+        "name": "Silver Gray",
+        "r": 218,
+        "g": 218,
+        "b": 222,
+        "hex": "#DADADE",
+        "starter": true
+      },
+      {
+        "code": "46",
+        "name": "Christmas Red",
+        "r": 224,
+        "g": 30,
+        "b": 62,
+        "hex": "#E01E3E",
+        "starter": true
+      },
+      {
+        "code": "47",
+        "name": "Deep Red",
+        "r": 196,
+        "g": 38,
+        "b": 52,
+        "hex": "#C42634",
+        "starter": true
+      },
+      {
+        "code": "20",
+        "name": "Crimson",
+        "r": 162,
+        "g": 24,
+        "b": 44,
+        "hex": "#A2182C",
+        "starter": true
+      },
+      {
+        "code": "44",
+        "name": "Garnet Dark",
+        "r": 122,
+        "g": 10,
+        "b": 32,
+        "hex": "#7A0A20",
+        "starter": true
+      },
+      {
+        "code": "11",
+        "name": "Coral",
+        "r": 230,
+        "g": 96,
+        "b": 94,
+        "hex": "#E6605E",
+        "starter": true
+      },
+      {
+        "code": "9",
+        "name": "Light Coral",
+        "r": 248,
+        "g": 158,
+        "b": 150,
+        "hex": "#F89E96",
+        "starter": true
+      },
+      {
+        "code": "77",
+        "name": "Deep Rose",
+        "r": 214,
+        "g": 62,
+        "b": 108,
+        "hex": "#D63E6C",
+        "starter": true
+      },
+      {
+        "code": "75",
+        "name": "Medium Rose",
+        "r": 236,
+        "g": 118,
+        "b": 150,
+        "hex": "#EC7696",
+        "starter": true
+      },
+      {
+        "code": "24",
+        "name": "Baby Pink",
+        "r": 252,
+        "g": 208,
+        "b": 214,
+        "hex": "#FCD0D6",
+        "starter": true
+      },
+      {
+        "code": "334",
+        "name": "Burnt Orange",
+        "r": 232,
+        "g": 96,
+        "b": 22,
+        "hex": "#E86016",
+        "starter": true
+      },
+      {
+        "code": "316",
+        "name": "Tangerine",
+        "r": 252,
+        "g": 142,
+        "b": 28,
+        "hex": "#FC8E1C",
+        "starter": true
+      },
+      {
+        "code": "303",
+        "name": "Marigold",
+        "r": 252,
+        "g": 182,
+        "b": 34,
+        "hex": "#FCB622",
+        "starter": true
+      },
+      {
+        "code": "297",
+        "name": "Bright Yellow",
+        "r": 252,
+        "g": 224,
+        "b": 42,
+        "hex": "#FCE02A",
+        "starter": true
+      },
+      {
+        "code": "293",
+        "name": "Pale Yellow",
+        "r": 254,
+        "g": 242,
+        "b": 152,
+        "hex": "#FEF298",
+        "starter": true
+      },
+      {
+        "code": "246",
+        "name": "Forest Green Dark",
+        "r": 26,
+        "g": 78,
+        "b": 36,
+        "hex": "#1A4E24",
+        "starter": true
+      },
+      {
+        "code": "228",
+        "name": "Bright Green",
+        "r": 24,
+        "g": 118,
+        "b": 42,
+        "hex": "#18762A",
+        "starter": true
+      },
+      {
+        "code": "227",
+        "name": "Kelly Green",
+        "r": 76,
+        "g": 158,
+        "b": 54,
+        "hex": "#4C9E36",
+        "starter": true
+      },
+      {
+        "code": "255",
+        "name": "Chartreuse",
+        "r": 156,
+        "g": 204,
+        "b": 66,
+        "hex": "#9CCC42",
+        "starter": true
+      },
+      {
+        "code": "266",
+        "name": "Olive Green",
+        "r": 118,
+        "g": 134,
+        "b": 60,
+        "hex": "#76863C",
+        "starter": true
+      },
+      {
+        "code": "189",
+        "name": "Deep Teal",
+        "r": 38,
+        "g": 108,
+        "b": 108,
+        "hex": "#266C6C",
+        "starter": true
+      },
+      {
+        "code": "187",
+        "name": "Teal Medium",
+        "r": 72,
+        "g": 150,
+        "b": 146,
+        "hex": "#489692",
+        "starter": true
+      },
+      {
+        "code": "185",
+        "name": "Aqua Light",
+        "r": 164,
+        "g": 220,
+        "b": 214,
+        "hex": "#A4DCD6",
+        "starter": true
+      },
+      {
+        "code": "152",
+        "name": "Dark Navy",
+        "r": 28,
+        "g": 42,
+        "b": 88,
+        "hex": "#1C2A58",
+        "starter": true
+      },
+      {
+        "code": "134",
+        "name": "Royal Blue",
+        "r": 24,
+        "g": 72,
+        "b": 128,
+        "hex": "#184880",
+        "starter": true
+      },
+      {
+        "code": "131",
+        "name": "Delft Blue",
+        "r": 82,
+        "g": 122,
+        "b": 166,
+        "hex": "#527AA6",
+        "starter": true
+      },
+      {
+        "code": "159",
+        "name": "Baby Blue",
+        "r": 164,
+        "g": 198,
+        "b": 226,
+        "hex": "#A4C6E2",
+        "starter": true
+      },
+      {
+        "code": "102",
+        "name": "Deep Violet",
+        "r": 96,
+        "g": 36,
+        "b": 86,
+        "hex": "#602456",
+        "starter": true
+      },
+      {
+        "code": "99",
+        "name": "Medium Violet",
+        "r": 154,
+        "g": 92,
+        "b": 136,
+        "hex": "#9A5C88",
+        "starter": true
+      },
+      {
+        "code": "108",
+        "name": "Lavender",
+        "r": 198,
+        "g": 168,
+        "b": 206,
+        "hex": "#C6A8CE",
+        "starter": true
+      },
+      {
+        "code": "382",
+        "name": "Espresso Brown",
+        "r": 42,
+        "g": 24,
+        "b": 12,
+        "hex": "#2A180C",
+        "starter": true
+      },
+      {
+        "code": "359",
+        "name": "Coffee Brown",
+        "r": 98,
+        "g": 56,
+        "b": 28,
+        "hex": "#62381C",
+        "starter": true
+      },
+      {
+        "code": "370",
+        "name": "Warm Chestnut",
+        "r": 152,
+        "g": 92,
+        "b": 48,
+        "hex": "#985C30",
+        "starter": true
+      },
+      {
+        "code": "363",
+        "name": "Golden Tan",
+        "r": 204,
+        "g": 148,
+        "b": 92,
+        "hex": "#CC945C",
+        "starter": true
+      },
+      {
+        "code": "366",
+        "name": "Sand",
+        "r": 236,
+        "g": 206,
+        "b": 168,
+        "hex": "#ECCEA8",
+        "starter": true
+      },
+      {
+        "code": "882",
+        "name": "Warm Skin",
+        "r": 246,
+        "g": 212,
+        "b": 188,
+        "hex": "#F6D4BC",
+        "starter": true
+      },
+      {
+        "code": "392",
+        "name": "Taupe Dark",
+        "r": 122,
+        "g": 110,
+        "b": 98,
+        "hex": "#7A6E62",
+        "starter": true
+      },
+      {
+        "code": "390",
+        "name": "Taupe Light",
+        "r": 184,
+        "g": 174,
+        "b": 162,
+        "hex": "#B8AEA2",
+        "starter": true
+      }
+    ],
+    "cosmo": [
+      {
+        "code": "100",
+        "name": "Pure White",
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "hex": "#FFFFFF",
+        "starter": true
+      },
+      {
+        "code": "111",
+        "name": "Cream White",
+        "r": 248,
+        "g": 243,
+        "b": 232,
+        "hex": "#F8F3E8",
+        "starter": true
+      },
+      {
+        "code": "600",
+        "name": "Jet Black",
+        "r": 22,
+        "g": 22,
+        "b": 24,
+        "hex": "#161618",
+        "starter": true
+      },
+      {
+        "code": "154",
+        "name": "Charcoal",
+        "r": 78,
+        "g": 78,
+        "b": 82,
+        "hex": "#4E4E52",
+        "starter": true
+      },
+      {
+        "code": "152",
+        "name": "Silver Gray",
+        "r": 164,
+        "g": 166,
+        "b": 170,
+        "hex": "#A4A6AA",
+        "starter": true
+      },
+      {
+        "code": "150",
+        "name": "Mist Gray",
+        "r": 220,
+        "g": 220,
+        "b": 224,
+        "hex": "#DCDCE0",
+        "starter": true
+      },
+      {
+        "code": "241",
+        "name": "Scarlet Red",
+        "r": 214,
+        "g": 34,
+        "b": 52,
+        "hex": "#D62234",
+        "starter": true
+      },
+      {
+        "code": "243",
+        "name": "Deep Crimson",
+        "r": 152,
+        "g": 18,
+        "b": 38,
+        "hex": "#981226",
+        "starter": true
+      },
+      {
+        "code": "346",
+        "name": "Coral Rose",
+        "r": 232,
+        "g": 102,
+        "b": 104,
+        "hex": "#E86668",
+        "starter": true
+      },
+      {
+        "code": "215",
+        "name": "Sakura Pink",
+        "r": 252,
+        "g": 198,
+        "b": 210,
+        "hex": "#FCC6D2",
+        "starter": true
+      },
+      {
+        "code": "219",
+        "name": "Berry Pink",
+        "r": 206,
+        "g": 56,
+        "b": 104,
+        "hex": "#CE3868",
+        "starter": true
+      },
+      {
+        "code": "284",
+        "name": "Persimmon Orange",
+        "r": 234,
+        "g": 102,
+        "b": 34,
+        "hex": "#EA6622",
+        "starter": true
+      },
+      {
+        "code": "703",
+        "name": "Apricot",
+        "r": 252,
+        "g": 172,
+        "b": 112,
+        "hex": "#FCAC70",
+        "starter": true
+      },
+      {
+        "code": "305",
+        "name": "Sunflower Yellow",
+        "r": 252,
+        "g": 206,
+        "b": 36,
+        "hex": "#FCCE24",
+        "starter": true
+      },
+      {
+        "code": "301",
+        "name": "Butter Yellow",
+        "r": 252,
+        "g": 238,
+        "b": 152,
+        "hex": "#FCEE98",
+        "starter": true
+      },
+      {
+        "code": "385",
+        "name": "Pine Green",
+        "r": 28,
+        "g": 84,
+        "b": 42,
+        "hex": "#1C542A",
+        "starter": true
+      },
+      {
+        "code": "383",
+        "name": "Leaf Green",
+        "r": 68,
+        "g": 146,
+        "b": 58,
+        "hex": "#44923A",
+        "starter": true
+      },
+      {
+        "code": "261",
+        "name": "Spring Moss",
+        "r": 148,
+        "g": 192,
+        "b": 82,
+        "hex": "#94C052",
+        "starter": true
+      },
+      {
+        "code": "674",
+        "name": "Deep Teal",
+        "r": 32,
+        "g": 112,
+        "b": 108,
+        "hex": "#20706C",
+        "starter": true
+      },
+      {
+        "code": "671",
+        "name": "Mint Aqua",
+        "r": 136,
+        "g": 208,
+        "b": 198,
+        "hex": "#88D0C6",
+        "starter": true
+      },
+      {
+        "code": "370",
+        "name": "Indigo Navy",
+        "r": 30,
+        "g": 48,
+        "b": 96,
+        "hex": "#1E3060",
+        "starter": true
+      },
+      {
+        "code": "367",
+        "name": "Cobalt Blue",
+        "r": 42,
+        "g": 92,
+        "b": 152,
+        "hex": "#2A5C98",
+        "starter": true
+      },
+      {
+        "code": "363",
+        "name": "Sky Blue",
+        "r": 148,
+        "g": 192,
+        "b": 228,
+        "hex": "#94C0E4",
+        "starter": true
+      },
+      {
+        "code": "226",
+        "name": "Wisteria Purple",
+        "r": 132,
+        "g": 84,
+        "b": 146,
+        "hex": "#845492",
+        "starter": true
+      },
+      {
+        "code": "223",
+        "name": "Lilac",
+        "r": 202,
+        "g": 176,
+        "b": 214,
+        "hex": "#CAB0D6",
+        "starter": true
+      },
+      {
+        "code": "315",
+        "name": "Dark Cocoa",
+        "r": 58,
+        "g": 34,
+        "b": 18,
+        "hex": "#3A2212",
+        "starter": true
+      },
+      {
+        "code": "313",
+        "name": "Chestnut",
+        "r": 134,
+        "g": 82,
+        "b": 42,
+        "hex": "#86522A",
+        "starter": true
+      },
+      {
+        "code": "311",
+        "name": "Warm Linen",
+        "r": 216,
+        "g": 182,
+        "b": 138,
+        "hex": "#D8B68A",
+        "starter": true
+      },
+      {
+        "code": "441",
+        "name": "Peach Skin",
+        "r": 248,
+        "g": 216,
+        "b": 192,
+        "hex": "#F8D8C0",
+        "starter": true
+      },
+      {
+        "code": "452",
+        "name": "Warm Stone",
+        "r": 150,
+        "g": 140,
+        "b": 128,
+        "hex": "#968C80",
+        "starter": true
+      }
+    ],
+    "perler": [
+      {
+        "code": "P01",
+        "name": "White",
+        "r": 247,
+        "g": 247,
+        "b": 245,
+        "hex": "#F7F7F5",
+        "starter": true
+      },
+      {
+        "code": "P02",
+        "name": "Cream",
+        "r": 242,
+        "g": 234,
+        "b": 196,
+        "hex": "#F2EAC4",
+        "starter": true
+      },
+      {
+        "code": "P03",
+        "name": "Yellow",
+        "r": 248,
+        "g": 214,
+        "b": 34,
+        "hex": "#F8D622",
+        "starter": true
+      },
+      {
+        "code": "P04",
+        "name": "Orange",
+        "r": 242,
+        "g": 114,
+        "b": 36,
+        "hex": "#F27224",
+        "starter": true
+      },
+      {
+        "code": "P05",
+        "name": "Red",
+        "r": 206,
+        "g": 34,
+        "b": 42,
+        "hex": "#CE222A",
+        "starter": true
+      },
+      {
+        "code": "P06",
+        "name": "Bubblegum",
+        "r": 238,
+        "g": 102,
+        "b": 148,
+        "hex": "#EE6694",
+        "starter": true
+      },
+      {
+        "code": "P07",
+        "name": "Purple",
+        "r": 110,
+        "g": 62,
+        "b": 142,
+        "hex": "#6E3E8E",
+        "starter": true
+      },
+      {
+        "code": "P08",
+        "name": "Dark Blue",
+        "r": 34,
+        "g": 58,
+        "b": 132,
+        "hex": "#223A84",
+        "starter": true
+      },
+      {
+        "code": "P09",
+        "name": "Light Blue",
+        "r": 74,
+        "g": 156,
+        "b": 212,
+        "hex": "#4A9CD4",
+        "starter": true
+      },
+      {
+        "code": "P10",
+        "name": "Dark Green",
+        "r": 28,
+        "g": 104,
+        "b": 58,
+        "hex": "#1C683A",
+        "starter": true
+      },
+      {
+        "code": "P11",
+        "name": "Light Green",
+        "r": 104,
+        "g": 184,
+        "b": 96,
+        "hex": "#68B860",
+        "starter": true
+      },
+      {
+        "code": "P12",
+        "name": "Brown",
+        "r": 98,
+        "g": 62,
+        "b": 42,
+        "hex": "#623E2A",
+        "starter": true
+      },
+      {
+        "code": "P17",
+        "name": "Grey",
+        "r": 144,
+        "g": 148,
+        "b": 152,
+        "hex": "#909498",
+        "starter": true
+      },
+      {
+        "code": "P18",
+        "name": "Black",
+        "r": 28,
+        "g": 28,
+        "b": 32,
+        "hex": "#1C1C20",
+        "starter": true
+      },
+      {
+        "code": "P20",
+        "name": "Rust",
+        "r": 158,
+        "g": 66,
+        "b": 44,
+        "hex": "#9E422C",
+        "starter": true
+      },
+      {
+        "code": "P21",
+        "name": "Light Brown",
+        "r": 158,
+        "g": 114,
+        "b": 72,
+        "hex": "#9E7248",
+        "starter": true
+      },
+      {
+        "code": "P33",
+        "name": "Peach",
+        "r": 244,
+        "g": 192,
+        "b": 166,
+        "hex": "#F4C0A6",
+        "starter": true
+      },
+      {
+        "code": "P35",
+        "name": "Tan",
+        "r": 204,
+        "g": 166,
+        "b": 124,
+        "hex": "#CCA67C",
+        "starter": true
+      },
+      {
+        "code": "P38",
+        "name": "Magenta",
+        "r": 218,
+        "g": 48,
+        "b": 118,
+        "hex": "#DA3076",
+        "starter": true
+      },
+      {
+        "code": "P48",
+        "name": "Pastel Blue",
+        "r": 118,
+        "g": 178,
+        "b": 224,
+        "hex": "#76B2E0",
+        "starter": true
+      },
+      {
+        "code": "P52",
+        "name": "Pastel Lavender",
+        "r": 168,
+        "g": 142,
+        "b": 204,
+        "hex": "#A88ECC",
+        "starter": true
+      },
+      {
+        "code": "P53",
+        "name": "Pastel Green",
+        "r": 136,
+        "g": 206,
+        "b": 152,
+        "hex": "#88CE98",
+        "starter": true
+      },
+      {
+        "code": "P54",
+        "name": "Pastel Yellow",
+        "r": 248,
+        "g": 236,
+        "b": 126,
+        "hex": "#F8EC7E",
+        "starter": true
+      },
+      {
+        "code": "P56",
+        "name": "Cheddar",
+        "r": 248,
+        "g": 166,
+        "b": 34,
+        "hex": "#F8A622",
+        "starter": true
+      },
+      {
+        "code": "P57",
+        "name": "Toothpaste",
+        "r": 154,
+        "g": 218,
+        "b": 208,
+        "hex": "#9ADAD0",
+        "starter": true
+      },
+      {
+        "code": "P58",
+        "name": "Hot Coral",
+        "r": 242,
+        "g": 86,
+        "b": 94,
+        "hex": "#F2565E",
+        "starter": true
+      },
+      {
+        "code": "P59",
+        "name": "Plum",
+        "r": 146,
+        "g": 62,
+        "b": 116,
+        "hex": "#923E74",
+        "starter": true
+      },
+      {
+        "code": "P60",
+        "name": "Kiwi Lime",
+        "r": 132,
+        "g": 194,
+        "b": 58,
+        "hex": "#84C23A",
+        "starter": true
+      },
+      {
+        "code": "P61",
+        "name": "Turquoise",
+        "r": 32,
+        "g": 152,
+        "b": 168,
+        "hex": "#2098A8",
+        "starter": true
+      },
+      {
+        "code": "P62",
+        "name": "Blush",
+        "r": 246,
+        "g": 168,
+        "b": 164,
+        "hex": "#F6A8A4",
+        "starter": true
+      },
+      {
+        "code": "P63",
+        "name": "Parrot Green",
+        "r": 22,
+        "g": 144,
+        "b": 124,
+        "hex": "#16907C",
+        "starter": true
+      },
+      {
+        "code": "P70",
+        "name": "Periwinkle Blue",
+        "r": 114,
+        "g": 134,
+        "b": 198,
+        "hex": "#7286C6",
+        "starter": true
+      },
+      {
+        "code": "P79",
+        "name": "Light Pink",
+        "r": 246,
+        "g": 184,
+        "b": 206,
+        "hex": "#F6B8CE",
+        "starter": false
+      },
+      {
+        "code": "P80",
+        "name": "Bright Green",
+        "r": 66,
+        "g": 174,
+        "b": 78,
+        "hex": "#42AE4E",
+        "starter": false
+      },
+      {
+        "code": "P81",
+        "name": "Light Grey",
+        "r": 188,
+        "g": 192,
+        "b": 196,
+        "hex": "#BCC0C4",
+        "starter": false
+      },
+      {
+        "code": "P82",
+        "name": "Evergreen",
+        "r": 38,
+        "g": 78,
+        "b": 56,
+        "hex": "#264E38",
+        "starter": false
+      },
+      {
+        "code": "P83",
+        "name": "Pink",
+        "r": 232,
+        "g": 132,
+        "b": 176,
+        "hex": "#E884B0",
+        "starter": false
+      },
+      {
+        "code": "P85",
+        "name": "Gold Metallic",
+        "r": 184,
+        "g": 144,
+        "b": 62,
+        "hex": "#B8903E",
+        "starter": false
+      },
+      {
+        "code": "P88",
+        "name": "Raspberry",
+        "r": 168,
+        "g": 36,
+        "b": 86,
+        "hex": "#A82456",
+        "starter": false
+      },
+      {
+        "code": "P90",
+        "name": "Butterscotch",
+        "r": 222,
+        "g": 148,
+        "b": 66,
+        "hex": "#DE9442",
+        "starter": false
+      },
+      {
+        "code": "P91",
+        "name": "Sand",
+        "r": 228,
+        "g": 202,
+        "b": 154,
+        "hex": "#E4CA9A",
+        "starter": false
+      },
+      {
+        "code": "P92",
+        "name": "Dark Grey",
+        "r": 84,
+        "g": 88,
+        "b": 94,
+        "hex": "#54585E",
+        "starter": false
+      },
+      {
+        "code": "P93",
+        "name": "Blueberry Creme",
+        "r": 142,
+        "g": 174,
+        "b": 218,
+        "hex": "#8EAEDA",
+        "starter": false
+      },
+      {
+        "code": "P94",
+        "name": "Shamrock",
+        "r": 46,
+        "g": 142,
+        "b": 84,
+        "hex": "#2E8E54",
+        "starter": false
+      },
+      {
+        "code": "P95",
+        "name": "Prickly Pear",
+        "r": 186,
+        "g": 202,
+        "b": 74,
+        "hex": "#BACA4A",
+        "starter": false
+      },
+      {
+        "code": "P96",
+        "name": "Cranapple",
+        "r": 142,
+        "g": 34,
+        "b": 48,
+        "hex": "#8E2230",
+        "starter": false
+      },
+      {
+        "code": "P97",
+        "name": "Prussian Blue",
+        "r": 42,
+        "g": 72,
+        "b": 108,
+        "hex": "#2A486C",
+        "starter": false
+      },
+      {
+        "code": "P98",
+        "name": "Sandstone",
+        "r": 214,
+        "g": 188,
+        "b": 158,
+        "hex": "#D6BC9E",
+        "starter": false
+      },
+      {
+        "code": "P101",
+        "name": "Charcoal",
+        "r": 58,
+        "g": 60,
+        "b": 66,
+        "hex": "#3A3C42",
+        "starter": false
+      },
+      {
+        "code": "P102",
+        "name": "Pewter",
+        "r": 124,
+        "g": 128,
+        "b": 132,
+        "hex": "#7C8084",
+        "starter": false
+      },
+      {
+        "code": "P103",
+        "name": "Midnight",
+        "r": 26,
+        "g": 36,
+        "b": 72,
+        "hex": "#1A2448",
+        "starter": false
+      },
+      {
+        "code": "P104",
+        "name": "Sky",
+        "r": 94,
+        "g": 192,
+        "b": 232,
+        "hex": "#5EC0E8",
+        "starter": false
+      },
+      {
+        "code": "P105",
+        "name": "Lagoon",
+        "r": 36,
+        "g": 132,
+        "b": 148,
+        "hex": "#248494",
+        "starter": false
+      },
+      {
+        "code": "P106",
+        "name": "Robin's Egg",
+        "r": 148,
+        "g": 212,
+        "b": 218,
+        "hex": "#94D4DA",
+        "starter": false
+      },
+      {
+        "code": "P107",
+        "name": "Mint",
+        "r": 182,
+        "g": 232,
+        "b": 196,
+        "hex": "#B6E8C4",
+        "starter": false
+      },
+      {
+        "code": "P108",
+        "name": "Olive",
+        "r": 112,
+        "g": 124,
+        "b": 58,
+        "hex": "#707C3A",
+        "starter": false
+      },
+      {
+        "code": "P109",
+        "name": "Fern",
+        "r": 88,
+        "g": 134,
+        "b": 72,
+        "hex": "#588648",
+        "starter": false
+      },
+      {
+        "code": "P110",
+        "name": "Sage",
+        "r": 148,
+        "g": 168,
+        "b": 134,
+        "hex": "#94A886",
+        "starter": false
+      },
+      {
+        "code": "P111",
+        "name": "Apricot",
+        "r": 248,
+        "g": 168,
+        "b": 114,
+        "hex": "#F8A872",
+        "starter": false
+      },
+      {
+        "code": "P112",
+        "name": "Tangerine",
+        "r": 244,
+        "g": 134,
+        "b": 54,
+        "hex": "#F48636",
+        "starter": false
+      },
+      {
+        "code": "P113",
+        "name": "Flame",
+        "r": 232,
+        "g": 72,
+        "b": 42,
+        "hex": "#E8482A",
+        "starter": false
+      },
+      {
+        "code": "P114",
+        "name": "Cherry",
+        "r": 174,
+        "g": 24,
+        "b": 42,
+        "hex": "#AE182A",
+        "starter": false
+      },
+      {
+        "code": "P115",
+        "name": "Salmon",
+        "r": 242,
+        "g": 136,
+        "b": 126,
+        "hex": "#F2887E",
+        "starter": false
+      },
+      {
+        "code": "P116",
+        "name": "Flamingo",
+        "r": 246,
+        "g": 142,
+        "b": 168,
+        "hex": "#F68EA8",
+        "starter": false
+      },
+      {
+        "code": "P117",
+        "name": "Orchid",
+        "r": 186,
+        "g": 118,
+        "b": 178,
+        "hex": "#BA76B2",
+        "starter": false
+      },
+      {
+        "code": "P118",
+        "name": "Eggplant",
+        "r": 82,
+        "g": 42,
+        "b": 88,
+        "hex": "#522A58",
+        "starter": false
+      },
+      {
+        "code": "P119",
+        "name": "Iris",
+        "r": 114,
+        "g": 94,
+        "b": 174,
+        "hex": "#725EAE",
+        "starter": false
+      },
+      {
+        "code": "P120",
+        "name": "Cobalt",
+        "r": 44,
+        "g": 92,
+        "b": 174,
+        "hex": "#2C5CAE",
+        "starter": false
+      },
+      {
+        "code": "P121",
+        "name": "Toasted Marshmallow",
+        "r": 232,
+        "g": 216,
+        "b": 192,
+        "hex": "#E8D8C0",
+        "starter": false
+      },
+      {
+        "code": "P122",
+        "name": "Gingerbread",
+        "r": 136,
+        "g": 84,
+        "b": 52,
+        "hex": "#885434",
+        "starter": false
+      },
+      {
+        "code": "P123",
+        "name": "Fawn",
+        "r": 192,
+        "g": 148,
+        "b": 108,
+        "hex": "#C0946C",
+        "starter": false
+      },
+      {
+        "code": "P124",
+        "name": "Espresso",
+        "r": 62,
+        "g": 38,
+        "b": 26,
+        "hex": "#3E261A",
+        "starter": false
+      }
+    ],
+    "hama": [
+      {
+        "code": "H01",
+        "name": "White",
+        "r": 248,
+        "g": 248,
+        "b": 246,
+        "hex": "#F8F8F6",
+        "starter": true
+      },
+      {
+        "code": "H02",
+        "name": "Cream",
+        "r": 242,
+        "g": 232,
+        "b": 186,
+        "hex": "#F2E8BA",
+        "starter": true
+      },
+      {
+        "code": "H03",
+        "name": "Yellow",
+        "r": 246,
+        "g": 206,
+        "b": 36,
+        "hex": "#F6CE24",
+        "starter": true
+      },
+      {
+        "code": "H04",
+        "name": "Orange",
+        "r": 236,
+        "g": 102,
+        "b": 34,
+        "hex": "#EC6622",
+        "starter": true
+      },
+      {
+        "code": "H05",
+        "name": "Red",
+        "r": 196,
+        "g": 34,
+        "b": 44,
+        "hex": "#C4222C",
+        "starter": true
+      },
+      {
+        "code": "H06",
+        "name": "Pink",
+        "r": 234,
+        "g": 124,
+        "b": 162,
+        "hex": "#EA7CA2",
+        "starter": true
+      },
+      {
+        "code": "H07",
+        "name": "Purple",
+        "r": 118,
+        "g": 66,
+        "b": 142,
+        "hex": "#76428E",
+        "starter": true
+      },
+      {
+        "code": "H08",
+        "name": "Blue",
+        "r": 36,
+        "g": 76,
+        "b": 152,
+        "hex": "#244C98",
+        "starter": true
+      },
+      {
+        "code": "H09",
+        "name": "Light Blue",
+        "r": 76,
+        "g": 144,
+        "b": 208,
+        "hex": "#4C90D0",
+        "starter": true
+      },
+      {
+        "code": "H10",
+        "name": "Green",
+        "r": 38,
+        "g": 128,
+        "b": 66,
+        "hex": "#268042",
+        "starter": true
+      },
+      {
+        "code": "H11",
+        "name": "Light Green",
+        "r": 112,
+        "g": 186,
+        "b": 104,
+        "hex": "#70BA68",
+        "starter": true
+      },
+      {
+        "code": "H12",
+        "name": "Brown",
+        "r": 94,
+        "g": 58,
+        "b": 38,
+        "hex": "#5E3A26",
+        "starter": true
+      },
+      {
+        "code": "H17",
+        "name": "Grey",
+        "r": 142,
+        "g": 146,
+        "b": 150,
+        "hex": "#8E9296",
+        "starter": true
+      },
+      {
+        "code": "H18",
+        "name": "Black",
+        "r": 26,
+        "g": 26,
+        "b": 30,
+        "hex": "#1A1A1E",
+        "starter": true
+      },
+      {
+        "code": "H20",
+        "name": "Reddish Brown",
+        "r": 146,
+        "g": 62,
+        "b": 42,
+        "hex": "#923E2A",
+        "starter": true
+      },
+      {
+        "code": "H21",
+        "name": "Light Brown",
+        "r": 168,
+        "g": 118,
+        "b": 72,
+        "hex": "#A87648",
+        "starter": true
+      },
+      {
+        "code": "H22",
+        "name": "Dark Red",
+        "r": 148,
+        "g": 24,
+        "b": 38,
+        "hex": "#941826",
+        "starter": true
+      },
+      {
+        "code": "H26",
+        "name": "Flesh",
+        "r": 244,
+        "g": 186,
+        "b": 158,
+        "hex": "#F4BA9E",
+        "starter": true
+      },
+      {
+        "code": "H27",
+        "name": "Beige",
+        "r": 214,
+        "g": 182,
+        "b": 142,
+        "hex": "#D6B68E",
+        "starter": true
+      },
+      {
+        "code": "H28",
+        "name": "Dark Green",
+        "r": 24,
+        "g": 78,
+        "b": 46,
+        "hex": "#184E2E",
+        "starter": true
+      },
+      {
+        "code": "H29",
+        "name": "Claret",
+        "r": 158,
+        "g": 38,
+        "b": 74,
+        "hex": "#9E264A",
+        "starter": true
+      },
+      {
+        "code": "H30",
+        "name": "Burgundy",
+        "r": 104,
+        "g": 24,
+        "b": 42,
+        "hex": "#68182A",
+        "starter": true
+      },
+      {
+        "code": "H31",
+        "name": "Turquoise",
+        "r": 54,
+        "g": 156,
+        "b": 168,
+        "hex": "#369CA8",
+        "starter": true
+      },
+      {
+        "code": "H43",
+        "name": "Pastel Yellow",
+        "r": 248,
+        "g": 236,
+        "b": 134,
+        "hex": "#F8EC86",
+        "starter": false
+      },
+      {
+        "code": "H44",
+        "name": "Pastel Red",
+        "r": 242,
+        "g": 118,
+        "b": 114,
+        "hex": "#F27672",
+        "starter": false
+      },
+      {
+        "code": "H45",
+        "name": "Pastel Purple",
+        "r": 168,
+        "g": 134,
+        "b": 198,
+        "hex": "#A886C6",
+        "starter": false
+      },
+      {
+        "code": "H46",
+        "name": "Pastel Blue",
+        "r": 126,
+        "g": 178,
+        "b": 224,
+        "hex": "#7EB2E0",
+        "starter": false
+      },
+      {
+        "code": "H47",
+        "name": "Pastel Green",
+        "r": 136,
+        "g": 208,
+        "b": 158,
+        "hex": "#88D09E",
+        "starter": false
+      },
+      {
+        "code": "H48",
+        "name": "Pastel Pink",
+        "r": 244,
+        "g": 174,
+        "b": 202,
+        "hex": "#F4AECA",
+        "starter": false
+      },
+      {
+        "code": "H49",
+        "name": "Azure",
+        "r": 52,
+        "g": 172,
+        "b": 212,
+        "hex": "#34ACD4",
+        "starter": false
+      },
+      {
+        "code": "H60",
+        "name": "Teddy Bear Brown",
+        "r": 184,
+        "g": 132,
+        "b": 74,
+        "hex": "#B8844A",
+        "starter": false
+      },
+      {
+        "code": "H70",
+        "name": "Light Grey",
+        "r": 192,
+        "g": 196,
+        "b": 200,
+        "hex": "#C0C4C8",
+        "starter": false
+      },
+      {
+        "code": "H71",
+        "name": "Dark Grey",
+        "r": 82,
+        "g": 86,
+        "b": 92,
+        "hex": "#52565C",
+        "starter": false
+      },
+      {
+        "code": "H75",
+        "name": "Tan",
+        "r": 196,
+        "g": 154,
+        "b": 114,
+        "hex": "#C49A72",
+        "starter": false
+      },
+      {
+        "code": "H76",
+        "name": "Nougat",
+        "r": 146,
+        "g": 102,
+        "b": 68,
+        "hex": "#926644",
+        "starter": false
+      },
+      {
+        "code": "H77",
+        "name": "Cloud White",
+        "r": 232,
+        "g": 234,
+        "b": 236,
+        "hex": "#E8EAEC",
+        "starter": false
+      }
+    ],
+    "artkal": [
+      {
+        "code": "S01",
+        "name": "White",
+        "r": 250,
+        "g": 250,
+        "b": 248,
+        "hex": "#FAFAF8",
+        "starter": true
+      },
+      {
+        "code": "S02",
+        "name": "Cream",
+        "r": 244,
+        "g": 236,
+        "b": 198,
+        "hex": "#F4ECC6",
+        "starter": true
+      },
+      {
+        "code": "S03",
+        "name": "Lemon Yellow",
+        "r": 250,
+        "g": 220,
+        "b": 42,
+        "hex": "#FADC2A",
+        "starter": true
+      },
+      {
+        "code": "S04",
+        "name": "Tangerine",
+        "r": 244,
+        "g": 128,
+        "b": 38,
+        "hex": "#F48026",
+        "starter": true
+      },
+      {
+        "code": "S05",
+        "name": "Bright Red",
+        "r": 214,
+        "g": 34,
+        "b": 44,
+        "hex": "#D6222C",
+        "starter": true
+      },
+      {
+        "code": "S06",
+        "name": "Rose Pink",
+        "r": 238,
+        "g": 108,
+        "b": 148,
+        "hex": "#EE6C94",
+        "starter": true
+      },
+      {
+        "code": "S07",
+        "name": "Violet",
+        "r": 118,
+        "g": 66,
+        "b": 148,
+        "hex": "#764294",
+        "starter": true
+      },
+      {
+        "code": "S08",
+        "name": "Royal Blue",
+        "r": 34,
+        "g": 72,
+        "b": 156,
+        "hex": "#22489C",
+        "starter": true
+      },
+      {
+        "code": "S09",
+        "name": "Sky Blue",
+        "r": 82,
+        "g": 166,
+        "b": 222,
+        "hex": "#52A6DE",
+        "starter": true
+      },
+      {
+        "code": "S10",
+        "name": "Emerald",
+        "r": 32,
+        "g": 128,
+        "b": 72,
+        "hex": "#208048",
+        "starter": true
+      },
+      {
+        "code": "S11",
+        "name": "Lime",
+        "r": 126,
+        "g": 194,
+        "b": 68,
+        "hex": "#7EC244",
+        "starter": true
+      },
+      {
+        "code": "S12",
+        "name": "Dark Brown",
+        "r": 88,
+        "g": 52,
+        "b": 34,
+        "hex": "#583422",
+        "starter": true
+      },
+      {
+        "code": "S13",
+        "name": "Black",
+        "r": 24,
+        "g": 24,
+        "b": 28,
+        "hex": "#18181C",
+        "starter": true
+      },
+      {
+        "code": "S14",
+        "name": "Medium Grey",
+        "r": 136,
+        "g": 140,
+        "b": 144,
+        "hex": "#888C90",
+        "starter": true
+      },
+      {
+        "code": "S15",
+        "name": "Light Grey",
+        "r": 196,
+        "g": 200,
+        "b": 204,
+        "hex": "#C4C8CC",
+        "starter": true
+      },
+      {
+        "code": "S16",
+        "name": "Charcoal",
+        "r": 68,
+        "g": 72,
+        "b": 78,
+        "hex": "#44484E",
+        "starter": true
+      },
+      {
+        "code": "S17",
+        "name": "Deep Crimson",
+        "r": 148,
+        "g": 22,
+        "b": 38,
+        "hex": "#941626",
+        "starter": true
+      },
+      {
+        "code": "S18",
+        "name": "Coral",
+        "r": 244,
+        "g": 104,
+        "b": 96,
+        "hex": "#F46860",
+        "starter": true
+      },
+      {
+        "code": "S19",
+        "name": "Peach Skin",
+        "r": 246,
+        "g": 194,
+        "b": 168,
+        "hex": "#F6C2A8",
+        "starter": true
+      },
+      {
+        "code": "S20",
+        "name": "Sand Beige",
+        "r": 224,
+        "g": 192,
+        "b": 152,
+        "hex": "#E0C098",
+        "starter": true
+      },
+      {
+        "code": "S21",
+        "name": "Chestnut",
+        "r": 148,
+        "g": 86,
+        "b": 48,
+        "hex": "#945630",
+        "starter": true
+      },
+      {
+        "code": "S22",
+        "name": "Golden Ochre",
+        "r": 218,
+        "g": 154,
+        "b": 58,
+        "hex": "#DA9A3A",
+        "starter": true
+      },
+      {
+        "code": "S23",
+        "name": "Forest Green",
+        "r": 28,
+        "g": 82,
+        "b": 48,
+        "hex": "#1C5230",
+        "starter": true
+      },
+      {
+        "code": "S24",
+        "name": "Olive Green",
+        "r": 114,
+        "g": 128,
+        "b": 58,
+        "hex": "#72803A",
+        "starter": true
+      },
+      {
+        "code": "S25",
+        "name": "Teal",
+        "r": 34,
+        "g": 134,
+        "b": 138,
+        "hex": "#22868A",
+        "starter": true
+      },
+      {
+        "code": "S26",
+        "name": "Mint",
+        "r": 152,
+        "g": 222,
+        "b": 198,
+        "hex": "#98DEC6",
+        "starter": true
+      },
+      {
+        "code": "S27",
+        "name": "Navy",
+        "r": 28,
+        "g": 42,
+        "b": 86,
+        "hex": "#1C2A56",
+        "starter": true
+      },
+      {
+        "code": "S28",
+        "name": "Periwinkle",
+        "r": 124,
+        "g": 142,
+        "b": 204,
+        "hex": "#7C8ECC",
+        "starter": true
+      },
+      {
+        "code": "S29",
+        "name": "Lavender",
+        "r": 184,
+        "g": 156,
+        "b": 212,
+        "hex": "#B89CD4",
+        "starter": true
+      },
+      {
+        "code": "S30",
+        "name": "Magenta",
+        "r": 206,
+        "g": 44,
+        "b": 114,
+        "hex": "#CE2C72",
+        "starter": true
+      },
+      {
+        "code": "S31",
+        "name": "Baby Pink",
+        "r": 248,
+        "g": 192,
+        "b": 210,
+        "hex": "#F8C0D2",
+        "starter": false
+      },
+      {
+        "code": "S32",
+        "name": "Pastel Blue",
+        "r": 142,
+        "g": 196,
+        "b": 232,
+        "hex": "#8EC4E8",
+        "starter": false
+      },
+      {
+        "code": "S33",
+        "name": "Pastel Yellow",
+        "r": 250,
+        "g": 238,
+        "b": 146,
+        "hex": "#FAEE92",
+        "starter": false
+      },
+      {
+        "code": "S34",
+        "name": "Sage Green",
+        "r": 146,
+        "g": 174,
+        "b": 136,
+        "hex": "#92AE88",
+        "starter": false
+      },
+      {
+        "code": "S35",
+        "name": "Rust Terracotta",
+        "r": 178,
+        "g": 76,
+        "b": 46,
+        "hex": "#B24C2E",
+        "starter": false
+      },
+      {
+        "code": "S36",
+        "name": "Plum",
+        "r": 132,
+        "g": 48,
+        "b": 102,
+        "hex": "#843066",
+        "starter": false
+      }
+    ]
+  }
+}

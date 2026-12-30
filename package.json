@@ -1,0 +1,42 @@
+{
+  "name": "stitch-palette-data",
+  "version": "1.0.0",
+  "description": "Curated 433-color thread and fuse bead palettes (DMC, Anchor, Cosmo, Perler, Hama, Artkal) with CIEDE2000 perceptual color matching and Open Cross Stitch (.oxs) XML helpers.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./palettes.json": "./data/palettes.json"
+  },
+  "files": [
+    "data",
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/palette.test.mjs"
+  },
+  "keywords": [
+    "cross-stitch",
+    "crochet",
+    "dmc-floss",
+    "anchor-thread",
+    "cosmo-floss",
+    "perler-beads",
+    "hama-beads",
+    "artkal-beads",
+    "ciede2000",
+    "oxs"
+  ],
+  "homepage": "https://pixelstitchlab.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wangbohua2942/stitch-palette-data.git"
+  },
+  "license": "MIT"
+}
